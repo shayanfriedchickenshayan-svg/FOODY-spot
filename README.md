@@ -1,5 +1,4 @@
-# FOODY-spot
-Best nexora good stall
+FOODY SPOT NEXORA 
 ```html
 <!doctype html>
 <html lang="en">
